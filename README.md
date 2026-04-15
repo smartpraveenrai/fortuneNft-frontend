@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+📄 Project README
+🚀 Project Overview
 
-## Getting Started
+This project integrates with Fortune NFT APIs and supports blockchain wallet interactions across multiple networks. It is designed to handle NFT transactions, wallet connectivity, and token-related operations securely.
 
-First, run the development server:
+🌐 Live Demo
 
-```bash
+🔗 https://fortunenft.world/
+
+⚙️ Environment Configuration
+
+Create a .env file in the root directory and configure the following variables:
+
+🌍 App & API URLs
+NEXT_PUBLIC_BASE_URL=
+NEXT_PUBLIC_UPLOAD_URL=
+NEXT_PUBLIC_UPLOAD_PATH_URL=
+NEXT_PUBLIC_APP_URL=https://fortunenft.world
+💼 Wallet Configuration
+Currency	Wallet Address
+BNB	
+BTC	
+ETH	
+TRX	
+ADA	
+DAI	
+POL	
+
+⚠️ Important: Never commit real wallet addresses or private keys to public repositories.
+
+🔗 Blockchain & Contract Details
+Item	Address
+BTMETA Contract Address	
+BTMETA Wallet Address	
+USDT Contract Address	
+🔍 Blockchain Explorer Links
+🪙 Token (BSC): https://bscscan.com/token/0x962d3e1397767310451EE72068B2E5bCef738bd8
+💰 Wallet Holdings: https://bscscan.com/token/0x962d3e1397767310451EE72068B2E5bCef738bd8?a=0xA5021FF959F4833a1F7160dE51E2E7401AB1A0bB
+🔗 Token Overview: https://bscscan.com/token/0x962d3e1397767310451EE72068B2E5bCef738bd8
+📦 Additional Configurations
+Service	URL
+QR Code API	https://api.qrserver.com/v1/create-qr-code
+
+Referral URL	https://fortunenft.world
+
+BSC Scan Base URL	https://bscscan.com/token
+⚡ Setup Instructions
+1️⃣ Clone the Repository
+git clone <your-repo-url>
+cd <your-project-folder>
+2️⃣ Install Dependencies
+npm install
+3️⃣ Configure Environment Variables
+
+Create a .env file and add the required variables (see above).
+
+4️⃣ Run the Development Server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+🔐 Security Best Practices
+❌ Do NOT expose:
+Private keys
+API secrets
+Wallet credentials
+✅ Use:
+.env.local for sensitive data
+Server-side environment variables for secure operations
+🔒 Add .env to .gitignore
+📌 Notes
+Ensure all environment variables are properly set before running the app.
+Double-check contract addresses before deployment.
+Use trusted blockchain explorers for verification.
