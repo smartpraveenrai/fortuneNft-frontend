@@ -1,17 +1,30 @@
-📄 Project README
-🚀 Project Overview
+# 🚀 Fortune NFT Project
 
-This project integrates with Fortune NFT APIs and supports blockchain wallet interactions across multiple networks. It is designed to handle NFT transactions, wallet connectivity, and token-related operations securely.
+This is a **Next.js** project integrated with **Fortune NFT APIs** and blockchain wallet functionality. It allows interaction with smart contracts, wallets, and NFT-related services.
 
-🌐 Live Demo
+---
 
-🔗 https://fortunenft.world/
+## 🌐 Live Demo
 
-⚙️ Environment Configuration
+https://fortunenft.world/
+
+---
+
+## ⚙️ Getting Started
+
+First, install dependencies:
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
 
 Create a .env file in the root directory and configure the following variables:
 
-🌍 App & API URLs
+## 🌍 App & API URLs
+
 NEXT_PUBLIC_BASE_URL=
 NEXT_PUBLIC_UPLOAD_URL=
 NEXT_PUBLIC_UPLOAD_PATH_URL=
@@ -28,7 +41,8 @@ POL
 
 ⚠️ Important: Never commit real wallet addresses or private keys to public repositories.
 
-🔗 Blockchain & Contract Details
+## 🔗 Blockchain & Contract Details
+
 Item	Address
 BTMETA Contract Address	
 BTMETA Wallet Address	
@@ -38,7 +52,9 @@ USDT Contract Address
 💰 Wallet Holdings: https://bscscan.com/token/0x962d3e1397767310451EE72068B2E5bCef738bd8?a=0xA5021FF959F4833a1F7160dE51E2E7401AB1A0bB
 🔗 Token Overview: https://bscscan.com/token/0x962d3e1397767310451EE72068B2E5bCef738bd8
 📦 Additional Configurations
-Service	URL
+
+## Service	URL
+
 QR Code API	https://api.qrserver.com/v1/create-qr-code
 
 Referral URL	https://fortunenft.world
